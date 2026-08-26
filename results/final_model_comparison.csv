@@ -1,0 +1,4 @@
+model,median_total_s,median_load_s,median_generation_tok_s,median_generated_tokens,correctness,instruction_following,completeness,clarity,quality_score,speed_rank,quality_rank
+llama3.2:3b,16.87,0.32835,7.787,128.0,4.416666666666667,4.5,3.5833333333333335,4.5,4.25,1,2
+qwen3:4b,21.28805,0.2593,6.2175,128.0,1.0,1.0,1.0,1.0,1.0,2,3
+gemma3:4b,22.9066,0.93815,6.029,128.0,4.5,4.916666666666667,3.25,4.833333333333333,4.375,3,1

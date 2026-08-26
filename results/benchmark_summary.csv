@@ -1,0 +1,4 @@
+model,median_total_s,median_load_s,median_prompt_tok_s,median_generation_tok_s,median_generated_tokens,runs,quality_score_1_to_5
+llama3.2:3b,16.87,0.32835000000000003,306.478,7.787,128.0,36,
+qwen3:4b,21.28805,0.2593,163.45049999999998,6.2175,128.0,36,
+gemma3:4b,22.906599999999997,0.93815,82.60249999999999,6.029,128.0,36,

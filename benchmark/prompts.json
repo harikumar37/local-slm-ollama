@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P01",
+    "category": "factual",
+    "prompt": "What is the capital of Japan? Answer in one sentence."
+  },
+  {
+    "id": "P02",
+    "category": "factual",
+    "prompt": "Name the three primary colors in the RGB color model and briefly explain what RGB stands for."
+  },
+  {
+    "id": "P03",
+    "category": "reasoning",
+    "prompt": "A train travels 120 km in 2 hours. At the same speed, how far will it travel in 45 minutes? Show the calculation."
+  },
+  {
+    "id": "P04",
+    "category": "reasoning",
+    "prompt": "If all A are B and all B are C, what can you conclude about A and C? Explain briefly."
+  },
+  {
+    "id": "P05",
+    "category": "coding",
+    "prompt": "Write a Python function that returns the factorial of n using iteration. Include a short explanation."
+  },
+  {
+    "id": "P06",
+    "category": "coding",
+    "prompt": "Find the bug in: for i in range(len(arr)): if arr[i] == target: return i. Explain what happens if target is absent and give a corrected function."
+  },
+  {
+    "id": "P07",
+    "category": "summarization",
+    "prompt": "Summarize this in exactly three bullet points: Local inference keeps prompts and generated text on the user's machine, can reduce network round trips, and avoids per-request cloud API charges. The tradeoff is that local inference consumes the user's CPU/GPU/RAM and may be slower for larger models."
+  },
+  {
+    "id": "P08",
+    "category": "instruction",
+    "prompt": "Give a concise checklist for deploying a small language model on a laptop with no internet access after the model files have already been installed."
+  },
+  {
+    "id": "P09",
+    "category": "reasoning",
+    "prompt": "Why can a smaller quantized language model be faster and cheaper to run than a larger model? Give three concrete reasons."
+  },
+  {
+    "id": "P10",
+    "category": "technical",
+    "prompt": "Explain the difference between time-to-first-token and tokens-per-second in LLM inference."
+  },
+  {
+    "id": "P11",
+    "category": "privacy",
+    "prompt": "A company handles confidential customer notes. Give four reasons it might prefer local SLM inference over sending prompts to a hosted API."
+  },
+  {
+    "id": "P12",
+    "category": "comparison",
+    "prompt": "Compare CPU-only and GPU-assisted local LLM inference in terms of latency, throughput, hardware cost, and energy use. Keep it under 150 words."
+  }
+]
